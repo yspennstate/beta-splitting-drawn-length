@@ -1,5 +1,7 @@
 # The drawn length of the critical beta-splitting tree grows linearly
 
+Zenodo: [doi:10.5281/zenodo.23329418](https://doi.org/10.5281/zenodo.23329418) (all versions).
+
 Companion material for the paper of the same title (Y. Shmalo, October 2026). [Read the paper](paper/main.pdf).
 
 In the critical beta-splitting tree with n leaves, a clade of m leaves splits into clades of i and m − i leaves
