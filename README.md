@@ -1,7 +1,5 @@
 # The drawn length of the critical beta-splitting tree grows linearly
 
-Zenodo: [10.13140/rg.2.2.21366.36162](https://doi.org/10.13140/rg.2.2.21366.36162)
-
 Zenodo: [doi:10.5281/zenodo.23329418](https://doi.org/10.5281/zenodo.23329418) (all versions).
 
 Companion material for the paper of the same title (Y. Shmalo, October 2026). [Read the paper](paper/main.pdf).
